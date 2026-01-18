@@ -1,0 +1,7 @@
+out/
+dist/
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
