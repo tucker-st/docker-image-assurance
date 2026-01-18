@@ -23,8 +23,19 @@ Tools are run via Docker containers (`anchore/syft` and `anchore/grype`), so you
 
 ---
 
+## Cross-Repository Workflow Guide
+
+This repository participates in a larger, composable container image control chain.
+
+For an end-to-end workflow covering hygiene, assurance, and policy enforcement, see:
+
+- CONTAINER_IMAGE_CONTROL_CHAIN_GUIDE.md in the DevSecOps Lab Index repository
+
+---
+
 ## Quick Start
 
 ```
 make assess IMAGE=alpine:latest
+```
 
